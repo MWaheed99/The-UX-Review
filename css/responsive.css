@@ -1,0 +1,258 @@
+@media (max-width: 1274px) {
+	.nav .nav-links,
+	.nav .nav-btn {
+		display: none;
+	}
+
+	.nav .icon {
+		display: block;
+	}
+}
+
+@media (max-width: 1140px) {
+	.hero-section .container {
+		flex-direction: column;
+		gap: 50px;
+	}
+  
+	.right-section {
+		width: 100%;
+	}
+  .right-section span {
+	top: -15px;
+	right: 10px;
+}
+
+	.right-section .img {
+		margin: 0 auto;
+		width: 95%;
+		height: 400px;
+		transform: rotate(0);
+	}
+}
+
+@media (max-width: 500px) {
+  .nav .logo {
+    font-size: 22px;
+  }
+  .hero-title{
+    font-size: 48px;
+    line-height: 60px;
+  }
+
+  .hero-section .hero-description {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  .right-section span {
+    right: 0;
+		padding: 10px;
+    font-size: 12px;
+}
+.right-section .img {
+		height: 100%;
+	}
+
+	button {
+		width: 100%;
+		padding: 15px;
+		font-size: 18px;
+	}
+}
+
+
+/*latest articles*/
+
+@media (max-width: 1023px) {
+	.latest-articles .container {
+		flex-direction: column;
+		gap: 50px;
+	}
+
+	.latest-articles .container .left-sec,
+	.latest-articles .container .right-sec {
+		width: 100%;
+	}
+
+	.latest-articles .container .left-sec .cards .card {
+		flex-direction: column;
+		gap: 20px;
+	}
+}
+
+@media (max-width: 640px) {
+	.latest-articles .container .left-sec .title h2 {
+		font-size: 32px;
+	}
+	.latest-articles .container .left-sec .title span{
+		display: none;
+	}
+	.latest-articles .container .left-sec .cards .card .content .admin-info {
+		flex-direction: column;
+		gap: 10px;
+		align-items: flex-start;
+	}
+
+
+	.latest-articles .container .left-sec .cards .card .content h3 {
+		font-size: 18px;
+		line-height: 24px;
+	}
+
+	.latest-articles .container .left-sec .cards .card .content p {
+		font-size: 14px;
+		line-height: 20px;
+	}
+
+	.latest-articles .container .left-sec button{
+		max-width: 400px;
+		width: 100%;
+	}
+}
+
+/*Authors*/
+
+@media (max-width: 1279px) {
+
+	.authors .container .cards {
+		flex-wrap: wrap;
+	}
+	.authors .container .cards .card {
+		flex: 1 1 500px;
+	}
+}
+
+@media (max-width: 620px) {
+	.container .section-header h2 {
+		font-size: 32px;
+	}
+
+	.container .section-header p {
+		font-size: 18px;
+		line-height: 24px;
+	}
+}
+
+@media (max-width: 420px){
+	.authors .container .cards .card .position {
+		font-size: 10px;
+		padding: 5px;
+	}
+	.authors .container .cards .card .img {
+		width: 100px;
+	}
+	.authors .container .cards .card .name h3 {
+		font-size: 18px;
+	}
+
+	.authors .container .cards .card .name p {
+		font-size: 16px;
+	}
+
+	.authors .container .cards .card .description {
+		font-size: 14px;
+		line-height: 20px;
+	}
+}
+
+/*	Join us */
+@media (max-width: 1023px) {
+	.join-us .container .content {
+		flex-direction: column;
+		gap: 50px;
+	}
+	.join-us .container .content .left-content,
+	.join-us .container .content .right-content {
+		width: 100%;
+	}
+}
+
+@media (max-width: 480px) {
+	.join-us .container .content .left-content h3 {
+		font-size: 27px;
+	}
+	.join-us .container .content .left-content p {
+		font-size: 15px;
+		line-height: 24px;
+	}
+
+	.join-us .container .content .left-content .what-offers li {
+		font-size: 14px;
+	}
+
+	.join-us .container .content .left-content .what-offers li i {
+		width: 30px;
+		height: 30px;
+		font-size: 16px;
+	}
+
+	.join-us .container .content .right-content{
+		padding: 20px;
+	}
+
+	.join-us .container .content .right-content h3 {
+		font-size: 23px;
+	}
+
+	.join-us .container .content .right-content .cards .card .description {
+		font-size: 14px;
+		line-height: 20px;
+	}
+
+	.join-us .container .content .right-content .cards .card .writer .name h4 {
+		font-size: 14px;
+	}
+
+	.join-us .container .content .right-content .cards .card .writer .name p {
+		font-size: 12px;
+	}
+}
+
+
+/*Footer*/
+
+@media (max-width: 1023px) {
+	.footer .container .top-footer {
+		flex-wrap: wrap;
+	}
+	.footer .newsletter{
+		width: 100%;
+		flex: 1;
+	}
+
+	.footer-bottom{
+		flex-direction: column;
+		gap: 20px;
+	}
+}
+
+@media (max-width: 767px) {
+	.footer .container .top-footer {
+		flex-direction: column;
+		gap: 50px;
+	}
+	.footer .logo h2 {
+		font-size: 26px;
+	}
+
+	.footer .top-footer .description,
+	.newsletter p {
+		font-size: 16px;
+		line-height: 24px;
+	}
+
+	.footer .top-footer .categories h3,
+	.footer .top-footer .newsletter h3 {
+		font-size: 20px;
+	}
+
+	.footer-links a {
+		font-size: 14px;
+	}
+
+	.footer-bottom p,
+	.legal-links a {
+		font-size: 14px;
+	}
+}
